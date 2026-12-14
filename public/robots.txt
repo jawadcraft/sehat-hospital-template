@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /aurelia-hospital-website/my-account
+Disallow: /aurelia-hospital-website/login
+Disallow: /aurelia-hospital-website/register
+Disallow: /aurelia-hospital-website/forgot-password
+
+# Aurelia Care Hospital is a fictional Pakistani hospital demonstration
+# and a free, open-source website template. Not a real medical facility.
+Sitemap: https://jawadiftikhar-dev.github.io/aurelia-hospital-website/sitemap.xml

@@ -1,0 +1,138 @@
+:root {
+  color-scheme: light;
+
+  --page: #f3f4ef;
+  --surface: #ffffff;
+  --surface-soft: #ecefe8;
+  --surface-sage: #e6ece3;
+  --surface-warm: #f8f7f2;
+
+  --lime-700: #526b16;
+  --lime-600: #a3cd32;
+  --lime-500: #b9e64a;
+  --lime-400: #c9ee6d;
+  --lime-100: #eff8d6;
+
+  --forest-950: #071e18;
+  --forest-900: #0b2a22;
+  --forest-800: #123a2e;
+  --forest-700: #1b4a3b;
+  --navy-950: #071e18;
+  --navy-900: #17392f;
+  --navy-800: #0b2a22;
+  --navy-700: #1b4a3b;
+
+  --teal-800: #05514f;
+  --teal-700: #086a67;
+  --teal-600: #0e8b86;
+  --teal-100: #d8ece7;
+
+  --mint-100: #eef2ec;
+  --mint-200: #e1e9df;
+  --mint-300: #c7d6c6;
+
+  --white: #ffffff;
+  --warm-white: #f7f8f3;
+  --paper: #ffffff;
+  --bone: #eef1ea;
+  --grey-50: #f7f8f4;
+  --grey-100: #eff1ec;
+  --grey-200: #e4e8e0;
+  --grey-300: #d2d9cf;
+
+  --ink-950: #0b2a22;
+  --ink-900: #17392f;
+  --ink-800: #1b4a3b;
+  --charcoal: #2b3e36;
+  --text: #2b3e36;
+  --ink: #17392f;
+  --muted: #5d6b64;
+  --muted-strong: #465850;
+  --line: #dfe4dc;
+  --line-strong: #c9d3c7;
+  --line-dark: rgba(250, 252, 251, 0.16);
+
+  --gold-600: #7f9e25;
+  --gold-500: #b9e64a;
+  --gold-100: #eff8d6;
+
+  --success-700: #1f6b47;
+  --success-100: #e6f4ec;
+  --danger-700: #a33a32;
+  --danger-100: #fbeceb;
+  --warning-700: #8a5a16;
+  --warning-100: #fbf1df;
+
+  --font-display: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --font-body: 'Inter Variable', 'Inter', 'Segoe UI', sans-serif;
+
+  --radius-xs: 8px;
+  --radius-sm: 14px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+  --radius-arch: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(15, 45, 35, 0.04);
+  --shadow-sm: 0 14px 34px -28px rgba(15, 45, 35, 0.28);
+  --shadow-md: 0 24px 60px -40px rgba(15, 45, 35, 0.32);
+  --shadow-lg: 0 40px 90px -50px rgba(15, 45, 35, 0.38);
+
+  --container: 1320px;
+  --gutter: clamp(1.25rem, 3.4vw, 3.25rem);
+  --section-y: clamp(4rem, 7.5vw, 7.5rem);
+  --masthead-height: 116px;
+  --header-height: 78px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur-base: 280ms;
+  --dur-slow: 520ms;
+
+  --focus-color: #0b7c78;
+  --focus-width: 2px;
+}
+
+.theme-ink,
+.site-footer,
+.emergency-band,
+.cta-banner,
+.emergency-page-hero,
+.services-emergency-strip,
+.auth-aside,
+.contact-emergency,
+.sidebar-card--navy,
+.booking-confirmation__reference,
+.lightbox-modal {
+  --focus-color: #b9e64a;
+}
+
+.why-home__panel,
+.cta-banner__panel,
+.section--lime,
+.theme-lime {
+  --focus-color: #0b2a22;
+}
+
+.masthead--overlay {
+  --focus-color: #b9e64a;
+}
+
+.theme-lime {
+  background: var(--lime-500);
+  color: var(--forest-900);
+}
+
+.theme-soft {
+  background: var(--surface-soft);
+}
+
+.theme-sage {
+  background: var(--surface-sage);
+}
+
+.theme-forest {
+  background: var(--forest-900);
+  color: rgba(255, 255, 255, 0.7);
+}
