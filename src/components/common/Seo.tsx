@@ -29,7 +29,8 @@ export function Seo({
   jsonLd,
 }: SeoProps) {
   const fullTitle = `${title} | ${hospital.name}`;
-  const canonical = `${hospital.url}${path}`;
+  const canonicalPath = path === '/' ? '/' : `${path.replace(/\/+$/, '')}/`;
+  const canonical = `${hospital.url}${canonicalPath}`;
   const imageUrl = image.startsWith('http') ? image : `${hospital.url}${image}`;
 
   const breadcrumbSchema =
@@ -41,7 +42,10 @@ export function Seo({
             '@type': 'ListItem',
             position: index + 1,
             name: crumb.name,
-            item: `${hospital.url}${crumb.path}`,
+            item:
+              crumb.path === '/'
+                ? `${hospital.url}/`
+                : `${hospital.url}${crumb.path.replace(/\/+$/, '')}/`,
           })),
         }
       : null;

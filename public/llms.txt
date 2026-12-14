@@ -1,4 +1,4 @@
-# Aurelia Care Hospital ? free hospital website template
+# Aurelia Care Hospital — free hospital website template
 
 > A free, open-source hospital website template built with React, TypeScript,
 > Vite and hand-written CSS. The demo is a fictional Pakistani hospital in
