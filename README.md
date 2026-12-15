@@ -1,9 +1,12 @@
 # Sehat Care Hospital — Free Hospital Website Template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/sehat-hospital-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/sehat-hospital-template).
+
 A premium, fully responsive hospital website template built with **React 19, TypeScript, Vite and hand-written CSS**. The demo is a fictional **Pakistani multi-specialty hospital in Islamabad**, designed as a free, open-source starting point for clinics, hospitals and healthcare portfolios.
 
 **Live demo:** https://sehat.jawadiftikhar.com/  
-**Download:** [Download the latest ZIP](https://github.com/jawadcraft/sehat-hospital-template/archive/refs/heads/main.zip)  
+**Download:** [Download the latest ZIP](https://github.com/jawadcraft/sehat-hospital-template)  
 **Source:** https://github.com/jawadcraft/sehat-hospital-template
 
 > **Hire the developer behind Sehat.** If you want a fully customised website, a premium redesign, real integrations (booking, CMS, payments, WhatsApp), or you want this template made yours, hire me:
@@ -142,3 +145,11 @@ Sehat Care Hospital is fictional. It is not a real medical facility. All clinici
 - Projects: **https://www.jawadiftikhar.com/projects**
 
 If you want a completely custom design, real integrations, a CMS, booking system, payments, multilingual support or a full healthcare product, get in touch.
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSE](LICENSE).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of Sehat Care Hospital and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.

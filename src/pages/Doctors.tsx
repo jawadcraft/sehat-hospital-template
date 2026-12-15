@@ -322,7 +322,7 @@ export default function Doctors() {
                 All 20 clinician profiles, qualifications, languages, availability windows and
                 consultation fees are fictional Pakistani demonstration content. They are not real
                 medical professionals and must not be used for real care. Portrait images are
-                illustrative AI photography and do not depict the named fictional clinicians.
+                illustrative imagery and do not depict the named fictional clinicians.
               </DemoNotice>
             </div>
           </div>

@@ -555,7 +555,7 @@ export function FacilitiesSection() {
           </Link>
         </div>
         <p className="section-fineprint">
-          Interiors are AI-generated illustrations of a fictional facility, not photographs of a
+          Interiors are illustrative images of a fictional facility, not photographs of a
           real hospital.
         </p>
       </div>

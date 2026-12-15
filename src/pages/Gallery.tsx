@@ -63,14 +63,14 @@ export default function Gallery() {
           '@type': 'ImageGallery',
           name: 'Sehat Care Hospital — illustrative gallery',
           description:
-            'AI-generated illustrative images of a fictional hospital facility. Not photographs of a real hospital.',
+            'Illustrative images of a fictional hospital facility. Not photographs of a real hospital.',
           disambiguatingDescription:
             'All images are illustrations of a fictional hospital. They do not depict real people or a real facility.',
         }}
       />
       <PageHero
         title="A hospital, imagined in light and quiet."
-        lead="Explore the illustrative spaces of Sehat Care through architectural, clinical and everyday moments. Every image is AI-generated for this fictional facility."
+        lead="Explore the illustrative spaces of Sehat Care through architectural, clinical and everyday moments. Every image is illustrative, created for this fictional facility."
         breadcrumbs={[{ name: 'Gallery', path: '/gallery' }]}
         context="Gallery"
         meta={[

@@ -41,7 +41,7 @@ export default function Facilities() {
           description:
             'Illustrative hospital facilities created for a website demonstration.',
           disambiguatingDescription:
-            'Fictional facility descriptions and AI-generated images. Not a real hospital.',
+            'Fictional facility descriptions and illustrative images. Not a real hospital.',
         }}
       />
       <PageHero
@@ -52,7 +52,7 @@ export default function Facilities() {
         meta={[
           { label: 'Facilities', value: '8 illustrative spaces' },
           { label: 'Access', value: 'Step-free throughout' },
-          { label: 'Images', value: 'AI-generated · fictional' },
+          { label: 'Images', value: 'Illustrative · fictional' },
         ]}
         image="/assets/images/hospital/courtyard-1200.webp"
         imageAlt="The tranquil illustrative courtyard at Sehat Care Hospital"
