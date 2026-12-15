@@ -3,8 +3,8 @@
 A premium, fully responsive hospital website template built with **React 19, TypeScript, Vite and hand-written CSS**. The demo is a fictional **Pakistani multi-specialty hospital in Islamabad**, designed as a free, open-source starting point for clinics, hospitals and healthcare portfolios.
 
 **Live demo:** https://sehat.jawadiftikhar.com/  
-**Download:** [Download the latest ZIP](https://github.com/jawadiftikhar-dev/sehat-hospital-template/archive/refs/heads/main.zip)  
-**Source:** https://github.com/jawadiftikhar-dev/sehat-hospital-template
+**Download:** [Download the latest ZIP](https://github.com/jawadcraft/sehat-hospital-template/archive/refs/heads/main.zip)  
+**Source:** https://github.com/jawadcraft/sehat-hospital-template
 
 > **Hire the developer behind Sehat.** If you want a fully customised website, a premium redesign, real integrations (booking, CMS, payments, WhatsApp), or you want this template made yours, hire me:
 >
@@ -73,7 +73,7 @@ No Tailwind, Bootstrap, MUI, Chakra or utility-first CSS.
 ## Run locally
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/sehat-hospital-template.git
+git clone https://github.com/jawadcraft/sehat-hospital-template.git
 cd sehat-hospital-template
 npm install
 npm run dev

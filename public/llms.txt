@@ -42,4 +42,4 @@ appointments only in the visitor's own browser via localStorage.
 ## Free template
 
 - [Free hospital website template](https://sehat.jawadiftikhar.com/free-hospital-website-template): download, stack, licensing and custom development.
-- [GitHub repository](https://github.com/jawadiftikhar-dev/sehat-hospital-template): source code under the MIT licence.
+- [GitHub repository](https://github.com/jawadcraft/sehat-hospital-template): source code under the MIT licence.

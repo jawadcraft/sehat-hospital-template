@@ -4,7 +4,7 @@ import { Seo } from '../components/common/Seo';
 import { PageHero } from '../components/common/PageHero';
 import { DemoNotice } from '../components/common/DemoNotice';
 
-const REPO = 'https://github.com/jawadiftikhar-dev/sehat-hospital-template';
+const REPO = 'https://github.com/jawadcraft/sehat-hospital-template';
 const DOWNLOAD = `${REPO}/archive/refs/heads/main.zip`;
 
 const included = [
