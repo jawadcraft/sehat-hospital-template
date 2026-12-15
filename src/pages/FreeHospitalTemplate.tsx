@@ -5,7 +5,7 @@ import { PageHero } from '../components/common/PageHero';
 import { DemoNotice } from '../components/common/DemoNotice';
 
 const REPO = 'https://github.com/jawadcraft/sehat-hospital-template';
-const DOWNLOAD = `${REPO}/archive/refs/heads/main.zip`;
+const DOWNLOAD = REPO;
 
 const included = [
   {
@@ -78,7 +78,7 @@ export default function FreeHospitalTemplate() {
           <>
             <a href={DOWNLOAD} className="btn btn--primary" target="_blank" rel="noreferrer noopener">
               <Download size={17} aria-hidden="true" />
-              Download the ZIP
+              View source code
             </a>
             <a href={REPO} className="btn btn--secondary" target="_blank" rel="noreferrer noopener">
               <Code2 size={17} aria-hidden="true" />
@@ -139,7 +139,7 @@ npm run dev`}</code>
             <div className="section-actions">
               <a href={DOWNLOAD} className="btn btn--primary" target="_blank" rel="noreferrer noopener">
                 <Download size={16} aria-hidden="true" />
-                Download ZIP
+                View source code
               </a>
               <Link to="/" className="btn btn--secondary">
                 Explore the live demo
