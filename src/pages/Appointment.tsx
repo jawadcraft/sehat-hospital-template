@@ -9,7 +9,7 @@ export default function Appointment() {
     <>
       <Seo
         title="Book an appointment"
-        description="Use the guided Aurelia Care demonstration booking flow to choose a fictional department, clinician, date and time. Saved only in your browser."
+        description="Use the guided Sehat Care demonstration booking flow to choose a fictional department, clinician, date and time. Saved only in your browser."
         path="/appointment"
         breadcrumbs={[{ name: 'Book an appointment', path: '/appointment' }]}
       />

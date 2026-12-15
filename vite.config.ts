@@ -1,9 +1,8 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-// The GitHub Pages workflow sets VITE_BASE_PATH=/aurelia-hospital-website/
-// Local development and preview use the site root.
-const base = process.env.VITE_BASE_PATH || '/'
+// Served from the root of the custom domain https://sehat.jawadiftikhar.com
+const base = '/'
 
 export default defineConfig({
   base,

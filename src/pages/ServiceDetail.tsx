@@ -28,7 +28,7 @@ export default function ServiceDetail() {
     <>
       <Seo
         title={service.name}
-        description={`${service.shortDescription} An illustrative service page for Aurelia Care Hospital.`}
+        description={`${service.shortDescription} An illustrative service page for Sehat Care Hospital.`}
         path={`/services/${service.slug}`}
         image={service.image}
         breadcrumbs={[
@@ -38,7 +38,7 @@ export default function ServiceDetail() {
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'MedicalWebPage',
-          name: `${service.name} — Aurelia Care Hospital`,
+          name: `${service.name} — Sehat Care Hospital`,
           description: service.shortDescription,
           isPartOf: { '@type': 'WebSite', name: hospital.name, url: hospital.url },
           disambiguatingDescription:
@@ -78,7 +78,7 @@ export default function ServiceDetail() {
           <div className="service-detail-main">
             <div className="content-block">
               <p className="about-context">Service overview</p>
-              <h2>{service.name} at Aurelia</h2>
+              <h2>{service.name} at Sehat</h2>
               {service.overview.map((paragraph) => (
                 <p key={paragraph.slice(0, 40)}>{paragraph}</p>
               ))}

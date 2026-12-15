@@ -10,7 +10,7 @@ export function ContactMap() {
     <div className="contact-map">
       <div className="contact-map__stage">
         <iframe
-          title="Google map of the Blue Area, Islamabad area, used as an illustrative reference for the fictional Aurelia Care Hospital"
+          title="Google map of the Blue Area, Islamabad area, used as an illustrative reference for the fictional Sehat Care Hospital"
           src={MAP_EMBED}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"

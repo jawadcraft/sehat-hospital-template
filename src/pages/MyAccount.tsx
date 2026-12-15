@@ -159,7 +159,7 @@ export default function MyAccount() {
     <>
       <Seo
         title="My account"
-        description="A simple demonstration patient account for Aurelia Care Hospital. View locally saved appointments and edit basic details."
+        description="A simple demonstration patient account for Sehat Care Hospital. View locally saved appointments and edit basic details."
         path="/my-account"
         noindex
       />

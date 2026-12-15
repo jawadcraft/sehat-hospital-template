@@ -43,7 +43,7 @@ export default function DoctorDetail() {
     <>
       <Seo
         title={`${doctor.name} — fictional profile`}
-        description={`${doctor.title}. ${doctor.experience} years of illustrative experience. Fictional clinician profile for the Aurelia Care Hospital demonstration.`}
+        description={`${doctor.title}. ${doctor.experience} years of illustrative experience. Fictional clinician profile for the Sehat Care Hospital demonstration.`}
         path={`/doctors/${doctor.slug}`}
         image={doctor.image}
         type="profile"
@@ -273,7 +273,7 @@ export default function DoctorDetail() {
         <div className="container">
           <SectionHeading
             title="More fictional specialists"
-            description="Explore other illustrative profiles in the Aurelia directory."
+            description="Explore other illustrative profiles in the Sehat directory."
             id="related-doctors-title"
           />
           <div className="doctor-grid">

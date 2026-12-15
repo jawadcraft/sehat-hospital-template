@@ -35,7 +35,7 @@ export default function NotFound() {
     <>
       <Seo
         title="Page not found"
-        description="This page could not be found in the Aurelia Care Hospital demonstration."
+        description="This page could not be found in the Sehat Care Hospital demonstration."
         path="/404"
         noindex
       />
@@ -59,7 +59,7 @@ export default function NotFound() {
             </div>
             <CareLine className="notfound__line" />
             <p className="notfound__fine">
-              Aurelia Care Hospital is a fictional demonstration. This 404 page is part of the
+              Sehat Care Hospital is a fictional demonstration. This 404 page is part of the
               project, not a real hospital error.
             </p>
           </div>

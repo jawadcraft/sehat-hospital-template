@@ -5,7 +5,7 @@ const sections: LegalSection[] = [
     id: 'commitment',
     title: 'Our accessibility commitment',
     paragraphs: [
-      'Aurelia Care is a fictional hospital demonstration, but the accessibility work is real. The site aims to meet the spirit of WCAG 2.2 Level AA for the public-facing experience, with particular attention to keyboard use, readable content, form errors, motion sensitivity and small-screen layouts.',
+      'Sehat Care is a fictional hospital demonstration, but the accessibility work is real. The site aims to meet the spirit of WCAG 2.2 Level AA for the public-facing experience, with particular attention to keyboard use, readable content, form errors, motion sensitivity and small-screen layouts.',
       'This is a target, not a claim of formal certification. Automated checks and manual testing can miss barriers, and some demonstration interactions use browser storage in ways a real production service would need to review more rigorously.',
     ],
   },
@@ -85,7 +85,7 @@ export default function Accessibility() {
       path="/accessibility"
       breadcrumb="Accessibility"
       updated="14 December 2026"
-      intro="Aurelia is imaginary; inclusive design is not. This statement describes the accessibility measures built into the demonstration and the limitations that remain."
+      intro="Sehat is imaginary; inclusive design is not. This statement describes the accessibility measures built into the demonstration and the limitations that remain."
       sections={sections}
     />
   );

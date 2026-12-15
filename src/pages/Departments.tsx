@@ -15,10 +15,10 @@ import { hospital } from '../data/site';
 const departmentsSchema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'Departments at Aurelia Care Hospital',
+  name: 'Departments at Sehat Care Hospital',
   description:
     'A fictional directory of 20 hospital departments created for a frontend website demonstration.',
-  isPartOf: { '@type': 'WebSite', name: 'Aurelia Care Hospital', url: hospital.url },
+  isPartOf: { '@type': 'WebSite', name: 'Sehat Care Hospital', url: hospital.url },
 };
 
 export default function Departments() {
@@ -72,7 +72,7 @@ export default function Departments() {
     <>
       <Seo
         title="Clinical departments"
-        description="Browse 20 fictional clinical departments at Aurelia Care Hospital, Islamabad, from cardiology and neurology to paediatrics, oncology and oral health."
+        description="Browse 20 fictional clinical departments at Sehat Care Hospital, Islamabad, from cardiology and neurology to paediatrics, oncology and oral health."
         path="/departments"
         breadcrumbs={[{ name: 'Departments', path: '/departments' }]}
         jsonLd={departmentsSchema}

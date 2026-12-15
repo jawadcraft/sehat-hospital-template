@@ -32,7 +32,7 @@ export default function PatientGuide() {
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'MedicalWebPage',
-          name: 'Patient guide — Aurelia Care Hospital',
+          name: 'Patient guide — Sehat Care Hospital',
           description:
             'Illustrative patient guidance created for a fictional hospital website demonstration.',
           disambiguatingDescription:
@@ -41,7 +41,7 @@ export default function PatientGuide() {
       />
       <PageHero
         title="Know what to expect, before you arrive."
-        lead="A practical guide to the fictional Aurelia experience — from preparing for a first appointment to understanding admission, discharge, visiting and patient rights."
+        lead="A practical guide to the fictional Sehat experience — from preparing for a first appointment to understanding admission, discharge, visiting and patient rights."
         breadcrumbs={[{ name: 'Patient Guide', path: '/patient-guide' }]}
         context="Patient guide"
         meta={[
@@ -50,7 +50,7 @@ export default function PatientGuide() {
           { label: 'Support', value: 'Mon–Sat, 09:00–20:00 PKT' },
         ]}
         image="/assets/images/hospital/reception-1200.webp"
-        imageAlt="The illustrative reception lounge at Aurelia Care Hospital"
+        imageAlt="The illustrative reception lounge at Sehat Care Hospital"
         actions={
           <>
             <Link to="/appointment" className="btn btn--primary">

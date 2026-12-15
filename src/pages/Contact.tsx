@@ -26,14 +26,14 @@ export default function Contact() {
     <>
       <Seo
         title="Contact us"
-        description="Contact the fictional Aurelia Care Hospital demonstration. Fictional Pakistani phone details, department extensions, a demo enquiry form and a Google map of Blue Area, Islamabad."
+        description="Contact the fictional Sehat Care Hospital demonstration. Fictional Pakistani phone details, department extensions, a demo enquiry form and a Google map of Blue Area, Islamabad."
         path="/contact"
         image="/assets/images/hospital/reception-1200.webp"
         breadcrumbs={[{ name: 'Contact', path: '/contact' }]}
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'ContactPage',
-          name: 'Contact Aurelia Care Hospital',
+          name: 'Contact Sehat Care Hospital',
           description:
             'Fictional contact information for a hospital website demonstration.',
           mainEntity: {
@@ -56,7 +56,7 @@ export default function Contact() {
       />
       <PageHero
         title="Talk to a person, not a maze."
-        lead="Questions about appointments, access needs or a non-clinical concern? Here is how the fictional Aurelia team would be reachable — and how to use the demonstration contact form."
+        lead="Questions about appointments, access needs or a non-clinical concern? Here is how the fictional Sehat team would be reachable — and how to use the demonstration contact form."
         breadcrumbs={[{ name: 'Contact', path: '/contact' }]}
         context="Contact and patient support"
         meta={[
@@ -65,7 +65,7 @@ export default function Contact() {
           { label: 'Enquiries', value: hospital.email.general },
         ]}
         image="/assets/images/hospital/reception-1200.webp"
-        imageAlt="The illustrative reception lounge at Aurelia Care Hospital"
+        imageAlt="The illustrative reception lounge at Sehat Care Hospital"
         actions={
           <>
             <a href={`tel:${hospital.phone.patientSupport.replace(/[^+\d]/g, '')}`} className="btn btn--primary">

@@ -7,7 +7,7 @@ const columns = [
   {
     title: 'The hospital',
     links: [
-      { label: 'About Aurelia', to: '/about' },
+      { label: 'About Sehat', to: '/about' },
       { label: 'Facilities', to: '/facilities' },
       { label: 'Gallery', to: '/gallery' },
       { label: 'Careers', to: '/careers' },

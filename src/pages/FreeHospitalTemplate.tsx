@@ -4,7 +4,7 @@ import { Seo } from '../components/common/Seo';
 import { PageHero } from '../components/common/PageHero';
 import { DemoNotice } from '../components/common/DemoNotice';
 
-const REPO = 'https://github.com/jawadiftikhar-dev/aurelia-hospital-website';
+const REPO = 'https://github.com/jawadiftikhar-dev/sehat-hospital-template';
 const DOWNLOAD = `${REPO}/archive/refs/heads/main.zip`;
 
 const included = [
@@ -47,7 +47,7 @@ export default function FreeHospitalTemplate() {
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'SoftwareSourceCode',
-          name: 'Aurelia Care Hospital — free hospital website template',
+          name: 'Sehat Care Hospital — free hospital website template',
           description:
             'A free, open-source hospital website template built with React, TypeScript, Vite and vanilla CSS, featuring a fictional Pakistani hospital.',
           codeRepository: REPO,
@@ -64,7 +64,7 @@ export default function FreeHospitalTemplate() {
       />
       <PageHero
         title="A free hospital website template."
-        lead="Aurelia Care is a free, open-source hospital template built with React, TypeScript, Vite and hand-written CSS. It ships as a polished fictional Pakistani hospital, ready to adapt for a real clinic, hospital or healthcare portfolio."
+        lead="Sehat Care is a free, open-source hospital template built with React, TypeScript, Vite and hand-written CSS. It ships as a polished fictional Pakistani hospital, ready to adapt for a real clinic, hospital or healthcare portfolio."
         breadcrumbs={[{ name: 'Free hospital website template', path: '/free-hospital-website-template' }]}
         context="Free template · open source"
         meta={[
@@ -73,7 +73,7 @@ export default function FreeHospitalTemplate() {
           { label: 'Demo', value: 'Pakistani hospital' },
         ]}
         image="/assets/images/hospital/atrium-detail-1200.webp"
-        imageAlt="The illustrative atrium at the fictional Aurelia Care Hospital"
+        imageAlt="The illustrative atrium at the fictional Sehat Care Hospital"
         actions={
           <>
             <a href={DOWNLOAD} className="btn btn--primary" target="_blank" rel="noreferrer noopener">
@@ -91,7 +91,7 @@ export default function FreeHospitalTemplate() {
       <section className="inner-section">
         <div className="container">
           <DemoNotice>
-            Aurelia Care Hospital is fictional. The template contains no backend, no real medical
+            Sehat Care Hospital is fictional. The template contains no backend, no real medical
             records, payments or appointment confirmations. Replace all demo content and contacts
             before using it for a real organisation.
           </DemoNotice>
@@ -132,7 +132,7 @@ export default function FreeHospitalTemplate() {
             </p>
             <pre className="template-code">
               <code>{`git clone ${REPO}.git
-cd aurelia-hospital-website
+cd sehat-hospital-template
 npm install
 npm run dev`}</code>
             </pre>
@@ -169,7 +169,7 @@ npm run dev`}</code>
             <p>
               This template is a starting point. If you need a custom design, real booking
               integrations, a CMS, payments, multilingual support or a complete healthcare product,
-              hire the developer behind Aurelia.
+              hire the developer behind Sehat.
             </p>
             <div className="template-hire__links">
               <a href="https://www.jawadiftikhar.com#contact" className="btn btn--primary" target="_blank" rel="noreferrer noopener">

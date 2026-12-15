@@ -37,7 +37,7 @@ export function DemoAccess({ redirect = '/my-account' }: { redirect?: string }) 
       store.addAppointment({
         userId: result.userId,
         patientName: 'Ayesha Farooq',
-        email: 'ayesha.farooq@demo.aureliacare.pk',
+        email: 'ayesha.farooq@demo.sehatcare.pk',
         phone: '+92 300 1234567',
         departmentSlug: 'cardiology',
         doctorSlug: 'adaeze-okonkwo',
@@ -49,7 +49,7 @@ export function DemoAccess({ redirect = '/my-account' }: { redirect?: string }) 
       store.addAppointment({
         userId: result.userId,
         patientName: 'Ayesha Farooq',
-        email: 'ayesha.farooq@demo.aureliacare.pk',
+        email: 'ayesha.farooq@demo.sehatcare.pk',
         phone: '+92 300 1234567',
         departmentSlug: 'neurology',
         doctorSlug: 'julian-mercado',

@@ -5,7 +5,7 @@ const sections: LegalSection[] = [
     id: 'demonstration',
     title: 'A demonstration, not a hospital',
     paragraphs: [
-      'Aurelia Care Hospital is a fictional multi-specialty hospital created for a frontend design and development portfolio. It is not a registered medical facility and does not provide medical care, appointments, diagnosis, treatment or emergency response.',
+      'Sehat Care Hospital is a fictional multi-specialty hospital created for a frontend design and development portfolio. It is not a registered medical facility and does not provide medical care, appointments, diagnosis, treatment or emergency response.',
       'All names, clinicians, departments, qualifications, statistics, testimonials, locations, phone numbers, email addresses, availability and accreditation references are illustrative. No real doctor, hospital or health service is represented.',
     ],
     note: 'By using this website, you acknowledge that it is a demonstration and that nothing on it constitutes a real clinical or commercial relationship.',

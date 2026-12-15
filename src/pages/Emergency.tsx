@@ -45,14 +45,14 @@ export default function Emergency() {
     <>
       <Seo
         title="Emergency care information"
-        description="Fictional emergency care guidance from Aurelia Care Hospital: when to seek urgent help, what happens on arrival, what to bring and how to contact the simulated department."
+        description="Fictional emergency care guidance from Sehat Care Hospital: when to seek urgent help, what happens on arrival, what to bring and how to contact the simulated department."
         path="/emergency"
         image="/assets/images/departments/emergency-1200.webp"
         breadcrumbs={[{ name: 'Emergency', path: '/emergency' }]}
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'MedicalWebPage',
-          name: 'Emergency care — Aurelia Care Hospital',
+          name: 'Emergency care — Sehat Care Hospital',
           description:
             'Illustrative emergency care information for a fictional hospital website demonstration.',
           about: { '@type': 'MedicalSpecialty', name: 'Emergency Medicine' },

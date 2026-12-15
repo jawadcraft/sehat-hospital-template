@@ -50,23 +50,23 @@ export default function Careers() {
     <>
       <Seo
         title="Careers"
-        description="Explore fictional career opportunities at Aurelia Care Hospital and try a demonstration application form. No real recruitment process exists."
+        description="Explore fictional career opportunities at Sehat Care Hospital and try a demonstration application form. No real recruitment process exists."
         path="/careers"
         image="/assets/images/hospital/nursing-team-1200.webp"
         breadcrumbs={[{ name: 'Careers', path: '/careers' }]}
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'WebPage',
-          name: 'Careers — Aurelia Care Hospital',
+          name: 'Careers — Sehat Care Hospital',
           description:
             'Fictional career information and a demonstration application form. No real jobs are advertised.',
           disambiguatingDescription:
-            'Aurelia Care Hospital is fictional. Nothing on this page is a real job vacancy or recruitment process.',
+            'Sehat Care Hospital is fictional. Nothing on this page is a real job vacancy or recruitment process.',
         }}
       />
       <PageHero
         title="Work that asks for both head and heart."
-        lead="Aurelia is imagined as a place where clinical rigour and human attention belong together. Explore fictional roles and try the demonstration application experience."
+        lead="Sehat is imagined as a place where clinical rigour and human attention belong together. Explore fictional roles and try the demonstration application experience."
         breadcrumbs={[{ name: 'Careers', path: '/careers' }]}
         context="Careers"
         meta={[
@@ -110,7 +110,7 @@ export default function Careers() {
               <p>
                 A premium hospital needs more than good equipment. It needs people who feel supported
                 enough to think clearly, ask for help and keep learning. These commitments are
-                illustrative, but they describe the kind of workplace Aurelia aspires to be.
+                illustrative, but they describe the kind of workplace Sehat aspires to be.
               </p>
               <p>
                 This page demonstrates how a careers section could feel: direct about expectations,

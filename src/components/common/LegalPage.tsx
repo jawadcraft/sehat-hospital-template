@@ -41,7 +41,7 @@ export function LegalPage({
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'WebPage',
-          name: `${title} — Aurelia Care Hospital`,
+          name: `${title} — Sehat Care Hospital`,
           description: lead,
           dateModified: '2026-12-14',
           disambiguatingDescription:
@@ -56,7 +56,7 @@ export function LegalPage({
         meta={[
           { label: 'Effective', value: updated },
           { label: 'Applies to', value: 'This demonstration website' },
-          { label: 'Contact', value: 'hello@aureliacare.pk' },
+          { label: 'Contact', value: 'hello@sehatcare.pk' },
         ]}
       />
       <section className="inner-section">

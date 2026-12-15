@@ -17,24 +17,17 @@ export function Logo({
           <circle className="logo__ring" cx="24" cy="24" r="22.5" />
           <path
             className="logo__letter"
-            d="M13.5 35.5 24 12l10.5 23.5"
+            d="M31.4 16.4c-2.1-2.7-4.8-4-7.8-3.8-4 .3-6.8 2.8-6.8 6.2 0 3.4 3.1 4.8 7.2 5 4.1.2 7.2 1.6 7.2 5.2 0 3.5-3 6-7.2 6-3.6 0-6.8-1.6-8.8-4.4"
             fill="none"
-            strokeWidth="2"
+            strokeWidth="2.2"
             strokeLinecap="round"
             strokeLinejoin="round"
-          />
-          <path
-            className="logo__cross"
-            d="M18.4 28.2h11.2"
-            fill="none"
-            strokeWidth="2"
-            strokeLinecap="round"
           />
           <circle className="logo__dot" cx="24" cy="12" r="2.1" />
         </svg>
       </span>
       <span className="logo__type">
-        <span className="logo__name">Aurelia</span>
+        <span className="logo__name">Sehat</span>
         {!compact ? <span className="logo__descriptor">Care Hospital</span> : null}
       </span>
     </Link>

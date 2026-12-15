@@ -30,14 +30,14 @@ export default function Facilities() {
     <>
       <Seo
         title="Facilities and infrastructure"
-        description="Explore the illustrative facilities of Aurelia Care Hospital: private patient suites, operating theatres, imaging, intensive care, maternity, rehabilitation and healing spaces."
+        description="Explore the illustrative facilities of Sehat Care Hospital: private patient suites, operating theatres, imaging, intensive care, maternity, rehabilitation and healing spaces."
         path="/facilities"
         image="/assets/images/hospital/courtyard-1200.webp"
         breadcrumbs={[{ name: 'Facilities', path: '/facilities' }]}
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'MedicalWebPage',
-          name: 'Facilities — Aurelia Care Hospital',
+          name: 'Facilities — Sehat Care Hospital',
           description:
             'Illustrative hospital facilities created for a website demonstration.',
           disambiguatingDescription:
@@ -46,7 +46,7 @@ export default function Facilities() {
       />
       <PageHero
         title="Built around recovery, not just treatment."
-        lead="Natural light, quiet rooms and a clear route through the hospital are part of the care environment. Explore the illustrative facilities imagined for Aurelia Care."
+        lead="Natural light, quiet rooms and a clear route through the hospital are part of the care environment. Explore the illustrative facilities imagined for Sehat Care."
         breadcrumbs={[{ name: 'Facilities', path: '/facilities' }]}
         context="Facilities and infrastructure"
         meta={[
@@ -55,7 +55,7 @@ export default function Facilities() {
           { label: 'Images', value: 'AI-generated · fictional' },
         ]}
         image="/assets/images/hospital/courtyard-1200.webp"
-        imageAlt="The tranquil illustrative courtyard at Aurelia Care Hospital"
+        imageAlt="The tranquil illustrative courtyard at Sehat Care Hospital"
         actions={
           <>
             <Link to="/gallery" className="btn btn--primary">

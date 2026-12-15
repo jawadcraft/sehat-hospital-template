@@ -42,7 +42,7 @@ export default function FAQ() {
     <>
       <Seo
         title="Frequently asked questions"
-        description="Answers to common questions about appointments, visiting, billing, services and the Aurelia Care website demonstration."
+        description="Answers to common questions about appointments, visiting, billing, services and the Sehat Care website demonstration."
         path="/faq"
         breadcrumbs={[{ name: 'FAQ', path: '/faq' }]}
         jsonLd={{

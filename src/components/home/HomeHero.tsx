@@ -57,7 +57,7 @@ const slides = [
     id: 'place',
     image: '/assets/images/hospital/exterior-dusk-1200.webp',
     imageAlt:
-      'The illustrative Aurelia Care Hospital exterior at dusk, with warm lit windows and landscaped gardens',
+      'The illustrative Sehat Care Hospital exterior at dusk, with warm lit windows and landscaped gardens',
     position: 'center 52%',
     tag: 'A hospital designed around calm.',
     title: (
@@ -118,11 +118,11 @@ export function HomeHero() {
       className="home-hero"
       role="region"
       aria-roledescription="carousel"
-      aria-label="Aurelia Care highlights"
+      aria-label="Sehat Care highlights"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
     >
-      <h1 className="sr-only">Aurelia Care Hospital — exceptional care, every moment</h1>
+      <h1 className="sr-only">Sehat Care Hospital — exceptional care, every moment</h1>
       <div className="home-hero__frame">
         <div className="home-hero__media-layer" aria-hidden="true">
           {slides.map((item, index) => (

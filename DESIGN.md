@@ -1,7 +1,7 @@
-# Aurelia Care Hospital — Design Direction
+# Sehat Care Hospital — Design Direction
 
 ## Concept
-**Calm modern healthcare, Pakistani editorial finish.** The visual language follows the supplied reference: a soft off-white canvas, an oversized cinematic hero, rounded photo cards, pill labels, and a vivid lime accent. Aurelia is a fictional premium hospital in **Blue Area, Islamabad**, designed as a free hospital website template: warm, human imagery, clear clinical information, Pakistani contacts, PKR fees and a calm, trustworthy tone.
+**Calm modern healthcare, Pakistani editorial finish.** The visual language follows the supplied reference: a soft off-white canvas, an oversized cinematic hero, rounded photo cards, pill labels, and a vivid lime accent. Sehat is a fictional premium hospital in **Blue Area, Islamabad**, designed as a free hospital website template: warm, human imagery, clear clinical information, Pakistani contacts, PKR fees and a calm, trustworthy tone.
 
 ## Signature elements
 - **Cinematic three-slide hero:** warm consultation photography, coordinated clinical teams and the dusk exterior. Each slide has its own editorial message, CTA pair and background; a numbered pager, previous/next controls and a pause/play control keep it usable. Autoplay respects `prefers-reduced-motion` and pauses on hover.

@@ -54,14 +54,14 @@ export default function Gallery() {
     <>
       <Seo
         title="Hospital gallery"
-        description="An illustrative photo gallery of the fictional Aurelia Care Hospital: architecture, clinical spaces, healing gardens and hospital life."
+        description="An illustrative photo gallery of the fictional Sehat Care Hospital: architecture, clinical spaces, healing gardens and hospital life."
         path="/gallery"
         image="/assets/images/hospital/exterior-hero-1200.webp"
         breadcrumbs={[{ name: 'Gallery', path: '/gallery' }]}
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'ImageGallery',
-          name: 'Aurelia Care Hospital — illustrative gallery',
+          name: 'Sehat Care Hospital — illustrative gallery',
           description:
             'AI-generated illustrative images of a fictional hospital facility. Not photographs of a real hospital.',
           disambiguatingDescription:
@@ -70,7 +70,7 @@ export default function Gallery() {
       />
       <PageHero
         title="A hospital, imagined in light and quiet."
-        lead="Explore the illustrative spaces of Aurelia Care through architectural, clinical and everyday moments. Every image is AI-generated for this fictional facility."
+        lead="Explore the illustrative spaces of Sehat Care through architectural, clinical and everyday moments. Every image is AI-generated for this fictional facility."
         breadcrumbs={[{ name: 'Gallery', path: '/gallery' }]}
         context="Gallery"
         meta={[
@@ -79,7 +79,7 @@ export default function Gallery() {
           { label: 'Project', value: 'Fictional demonstration' },
         ]}
         image="/assets/images/hospital/exterior-hero-1200.webp"
-        imageAlt="The illustrative exterior of Aurelia Care Hospital with olive trees"
+        imageAlt="The illustrative exterior of Sehat Care Hospital with olive trees"
         actions={
           <>
             <Link to="/facilities" className="btn btn--primary">

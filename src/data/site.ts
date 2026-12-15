@@ -11,12 +11,12 @@ import type {
 } from '../types';
 
 export const hospital = {
-  name: 'Aurelia Care Hospital',
-  shortName: 'Aurelia',
+  name: 'Sehat Care Hospital',
+  shortName: 'Sehat',
   tagline: 'Exceptional Care. Every Moment Matters.',
   established: '2004',
   fictionalNote:
-    'Aurelia Care Hospital is a fictional Pakistani hospital created for this website demonstration. It is not an operating medical facility, and its people, addresses, contact details, statistics, prices and credentials are illustrative.',
+    'Sehat Care Hospital is a fictional Pakistani hospital created for this website demonstration. It is not an operating medical facility, and its people, addresses, contact details, statistics, prices and credentials are illustrative.',
   address: {
     line1: '12-A, Jinnah Avenue',
     line2: 'Blue Area, Islamabad',
@@ -31,11 +31,11 @@ export const hospital = {
     careers: '+92 51 111 229 900',
   },
   email: {
-    general: 'hello@aureliacare.pk',
-    appointments: 'appointments@aureliacare.pk',
-    billing: 'billing@aureliacare.pk',
-    careers: 'careers@aureliacare.pk',
-    media: 'media@aureliacare.pk',
+    general: 'hello@sehatcare.pk',
+    appointments: 'appointments@sehatcare.pk',
+    billing: 'billing@sehatcare.pk',
+    careers: 'careers@sehatcare.pk',
+    media: 'media@sehatcare.pk',
   },
   hours: {
     outpatient: 'Monday–Saturday, 09:00–20:00',
@@ -45,7 +45,7 @@ export const hospital = {
   },
   locationPrompt: 'Blue Area, Islamabad',
   socialNote: 'No social media accounts are operated for this demonstration.',
-  url: 'https://jawadiftikhar-dev.github.io/aurelia-hospital-website',
+  url: 'https://sehat.jawadiftikhar.com',
   emergencyService: 'Rescue 1122',
 };
 
@@ -108,7 +108,7 @@ export const timeline: TimelineItem[] = [
     year: '2004',
     title: 'A community hospital opens in Islamabad',
     description:
-      'Aurelia begins as a small community hospital on Jinnah Avenue, Islamabad, with a focus on general medicine and family care. This history is fictional.',
+      'Sehat begins as a small community hospital on Jinnah Avenue, Islamabad, with a focus on general medicine and family care. This history is fictional.',
   },
   {
     year: '2009',
@@ -574,7 +574,7 @@ export const careerRoles: CareerRole[] = [
 export const galleryImages: GalleryImage[] = [
   {
     src: '/assets/images/hospital/exterior-hero-1200.webp',
-    alt: 'Aurelia Care Hospital’s curved limestone and glass exterior with olive trees',
+    alt: 'Sehat Care Hospital’s curved limestone and glass exterior with olive trees',
     caption: 'The north entrance and olive-lined forecourt',
     category: 'Architecture',
     width: 1200,

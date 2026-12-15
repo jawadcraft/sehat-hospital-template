@@ -53,23 +53,23 @@ export default function Services() {
     <>
       <Seo
         title="Medical services"
-        description="Explore fictional hospital services at Aurelia Care: emergency care, diagnostic imaging, laboratory testing, surgery, intensive care, maternity, rehabilitation and more."
+        description="Explore fictional hospital services at Sehat Care: emergency care, diagnostic imaging, laboratory testing, surgery, intensive care, maternity, rehabilitation and more."
         path="/services"
         image="/assets/images/hospital/consultation-1200.webp"
         breadcrumbs={[{ name: 'Services', path: '/services' }]}
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'CollectionPage',
-          name: 'Medical services at Aurelia Care Hospital',
+          name: 'Medical services at Sehat Care Hospital',
           description:
             'A fictional services directory created for a frontend website demonstration.',
           disambiguatingDescription:
-            'Aurelia Care Hospital is fictional. No real medical services are provided.',
+            'Sehat Care Hospital is fictional. No real medical services are provided.',
         }}
       />
       <PageHero
         title="Care beyond the consultation."
-        lead="From urgent assessment and diagnostics to maternity, surgery and rehabilitation, explore the fictional services that make up the Aurelia hospital experience."
+        lead="From urgent assessment and diagnostics to maternity, surgery and rehabilitation, explore the fictional services that make up the Sehat hospital experience."
         breadcrumbs={[{ name: 'Services', path: '/services' }]}
         context="Medical services"
         meta={[

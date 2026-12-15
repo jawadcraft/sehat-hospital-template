@@ -198,7 +198,7 @@ export function SearchDialog({ open, onClose }: SearchDialogProps) {
     <Modal
       open={open}
       onClose={handleClose}
-      title="Search Aurelia Care"
+      title="Search Sehat Care"
       className="search-modal"
       variant="sheet"
     >

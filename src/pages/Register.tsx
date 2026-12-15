@@ -69,7 +69,7 @@ export default function Register() {
     <>
       <Seo
         title="Create a demo account"
-        description="Create a simulated patient account for the Aurelia Care Hospital website demonstration. Stored only in your browser."
+        description="Create a simulated patient account for the Sehat Care Hospital website demonstration. Stored only in your browser."
         path="/register"
         noindex
       />

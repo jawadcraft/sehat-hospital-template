@@ -57,7 +57,7 @@ export default function Login() {
     <>
       <Seo
         title="Patient login"
-        description="Sign in to the fictional Aurelia Care patient portal demonstration. Simulated authentication using local browser storage only."
+        description="Sign in to the fictional Sehat Care patient portal demonstration. Simulated authentication using local browser storage only."
         path="/login"
         noindex
       />

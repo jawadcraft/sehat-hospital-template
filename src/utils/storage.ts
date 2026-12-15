@@ -59,10 +59,10 @@ export function sessionRemove(key: string): void {
 }
 
 export const STORAGE_KEYS = {
-  accounts: 'aurelia.accounts.v1',
-  session: 'aurelia.session.v1',
-  appointments: 'aurelia.appointments.v1',
-  newsletter: 'aurelia.newsletter.v1',
-  contactMessages: 'aurelia.contactMessages.v1',
-  careerApplications: 'aurelia.careerApplications.v1',
+  accounts: 'sehat.accounts.v1',
+  session: 'sehat.session.v1',
+  appointments: 'sehat.appointments.v1',
+  newsletter: 'sehat.newsletter.v1',
+  contactMessages: 'sehat.contactMessages.v1',
+  careerApplications: 'sehat.careerApplications.v1',
 } as const;

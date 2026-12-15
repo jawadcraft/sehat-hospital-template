@@ -68,7 +68,7 @@ export default function About() {
     <>
       <Seo
         title="About the hospital"
-        description="Meet the fictional Pakistani Aurelia Care Hospital in Islamabad: mission, values, leadership, quality commitments and illustrative history. A free hospital website template and premium healthcare demonstration."
+        description="Meet the fictional Pakistani Sehat Care Hospital in Islamabad: mission, values, leadership, quality commitments and illustrative history. A free hospital website template and premium healthcare demonstration."
         path="/about"
         image="/assets/images/hospital/nursing-team-1200.webp"
         keywords="fictional Pakistani hospital, Islamabad hospital website, free hospital template, healthcare website design"
@@ -77,9 +77,9 @@ export default function About() {
       />
       <PageHero
         title="A hospital imagined around the person."
-        lead="Aurelia Care is a fictional multi-specialty hospital in Islamabad, Pakistan, created to demonstrate what a calmer, clearer patient experience could look like online — and how a premium healthcare brand can feel both credible and human."
+        lead="Sehat Care is a fictional multi-specialty hospital in Islamabad, Pakistan, created to demonstrate what a calmer, clearer patient experience could look like online — and how a premium healthcare brand can feel both credible and human."
         breadcrumbs={[{ name: 'About Us', path: '/about' }]}
-        context="About Aurelia"
+        context="About Sehat"
         meta={[
           { label: 'Established', value: '2004 · fictional' },
           { label: 'Location', value: 'Blue Area, Islamabad' },
@@ -106,7 +106,7 @@ export default function About() {
             <p className="about-context">Our purpose</p>
             <h2>Clinically excellent. Humanly legible.</h2>
             <p>
-              Hospitals can be extraordinary places and still feel impossible to navigate. Aurelia
+              Hospitals can be extraordinary places and still feel impossible to navigate. Sehat
               was imagined around a different emphasis: specialist medicine delivered with enough
               time, plain language and continuity for people to feel like participants rather than
               passengers.
@@ -116,7 +116,7 @@ export default function About() {
               clinician profiles, the booking flow and the account area — is shaped by that idea.
             </p>
             <DemoNotice>
-              Aurelia Care Hospital is entirely fictional. The people, history, credentials,
+              Sehat Care Hospital is entirely fictional. The people, history, credentials,
               statistics and contact details on this page are illustrative and do not describe a
               real facility.
             </DemoNotice>
@@ -263,7 +263,7 @@ export default function About() {
               honest review when something goes wrong.
             </p>
             <p>
-              Aurelia’s commitments below are illustrative, but they reflect the kind of visible
+              Sehat’s commitments below are illustrative, but they reflect the kind of visible
               standards a fictional premium hospital should aspire to.
             </p>
             <ul className="quality-list">
@@ -289,7 +289,7 @@ export default function About() {
               <h2 id="credentials-title">Clearly illustrative. Never claimed as real.</h2>
             </div>
             <p>
-              As a fictional demonstration hospital, Aurelia does not hold or claim any real
+              As a fictional demonstration hospital, Sehat does not hold or claim any real
               accreditation. The items below are placeholder commitments, not certificates from an
               external body.
             </p>

@@ -41,7 +41,7 @@ export default function DepartmentDetail() {
     <>
       <Seo
         title={`${department.name} department`}
-        description={`${department.shortDescription} Explore the fictional ${department.name} department at Aurelia Care Hospital.`}
+        description={`${department.shortDescription} Explore the fictional ${department.name} department at Sehat Care Hospital.`}
         path={`/departments/${department.slug}`}
         image={department.image}
         breadcrumbs={[
@@ -51,7 +51,7 @@ export default function DepartmentDetail() {
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'MedicalWebPage',
-          name: `${department.name} — Aurelia Care Hospital`,
+          name: `${department.name} — Sehat Care Hospital`,
           description: department.shortDescription,
           about: { '@type': 'MedicalSpecialty', name: department.name },
           isPartOf: { '@type': 'WebSite', name: hospital.name, url: hospital.url },

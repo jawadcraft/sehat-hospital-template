@@ -26,7 +26,7 @@ export default function ForgotPassword() {
     <>
       <Seo
         title="Forgot password"
-        description="Simulated password reset confirmation for the Aurelia Care Hospital website demonstration. No real reset email is sent."
+        description="Simulated password reset confirmation for the Sehat Care Hospital website demonstration. No real reset email is sent."
         path="/forgot-password"
         noindex
       />

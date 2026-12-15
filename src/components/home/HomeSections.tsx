@@ -27,13 +27,13 @@ export function FeatureCards() {
     <section className="feature-cards section" aria-labelledby="feature-cards-title">
       <div className="container">
         <h2 id="feature-cards-title" className="sr-only">
-          What defines care at Aurelia
+          What defines care at Sehat
         </h2>
         <div className="feature-cards__grid">
           <article className="feature-card feature-card--lead">
             <ResponsiveImage
               src="/assets/images/hospital/atrium-detail-1200.webp"
-              alt="The illustrative atrium at Aurelia Care, with a sculptural staircase and hanging greenery"
+              alt="The illustrative atrium at Sehat Care, with a sculptural staircase and hanging greenery"
               sizes="(min-width: 1100px) 55vw, 100vw"
               className="feature-card__lead-image"
             />
@@ -49,7 +49,7 @@ export function FeatureCards() {
                 specialist medicine should feel clear, calm and personal.
               </p>
               <Link to="/about" className="feature-card__cta feature-card__cta--light">
-                More about Aurelia
+                More about Sehat
                 <span className="feature-card__cta-icon" aria-hidden="true">
                   <ArrowUpRight size={15} />
                 </span>
@@ -125,7 +125,7 @@ export function HospitalStory() {
             <p className="meta-line">The hospital</p>
             <h2 id="story-title">Care that begins with listening.</h2>
             <p className="hospital-story__lead">
-              Aurelia Care is a fictional hospital in Islamabad, shaped around clinical excellence,
+              Sehat Care is a fictional hospital in Islamabad, shaped around clinical excellence,
               calm communication and one coordinated team.
             </p>
             <p>
@@ -134,7 +134,7 @@ export function HospitalStory() {
               move together.
             </p>
             <Link to="/about" className="btn btn--primary">
-              More about Aurelia
+              More about Sehat
               <ArrowUpRight size={15} aria-hidden="true" />
             </Link>
           </div>
@@ -318,14 +318,14 @@ const whyItems = [
   },
 ];
 
-export function WhyAurelia() {
+export function WhySehat() {
   return (
     <section className="why-home section" aria-labelledby="why-home-title">
       <div className="container">
         <div className="why-home__panel">
           <div className="why-home__top">
             <div className="why-home__copy">
-              <p className="meta-line meta-line--lime">Why Aurelia</p>
+              <p className="meta-line meta-line--lime">Why Sehat</p>
               <h2 id="why-home-title">Clinical precision. Human attention.</h2>
               <p>
                 A premium hospital should not feel complicated. Every part of this fictional
@@ -639,7 +639,7 @@ export function HealthJournal() {
           </div>
           <div className="journal-home__aside">
             <p>
-              Plain-language guides from the fictional Aurelia clinical team. Educational only —
+              Plain-language guides from the fictional Sehat clinical team. Educational only —
               never a substitute for individual medical advice.
             </p>
             <Link to="/health-library" className="btn btn--secondary">
@@ -699,7 +699,7 @@ export function NewsletterSection() {
             <p className="meta-line">Demonstration newsletter</p>
             <h2 id="newsletter-home-title">Health notes, without the noise.</h2>
             <p>
-              Occasional educational articles from the fictional Aurelia team. This demo stores your
+              Occasional educational articles from the fictional Sehat team. This demo stores your
               email locally and never sends anything.
             </p>
           </div>

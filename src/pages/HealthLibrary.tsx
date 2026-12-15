@@ -91,14 +91,14 @@ export default function HealthLibrary() {
     <>
       <Seo
         title="Health library"
-        description="Plain-language health education from the fictional Aurelia Care team: heart health, mental health, nutrition, women's and children's health, fitness and preventive care."
+        description="Plain-language health education from the fictional Sehat Care team: heart health, mental health, nutrition, women's and children's health, fitness and preventive care."
         path="/health-library"
         image="/assets/images/health-library/general-wellness-1200.webp"
         breadcrumbs={[{ name: 'Health Library', path: '/health-library' }]}
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'CollectionPage',
-          name: 'Aurelia Care Health Library',
+          name: 'Sehat Care Health Library',
           description:
             'Illustrative health education articles from a fictional hospital team, created for a website demonstration.',
           disambiguatingDescription:
@@ -107,7 +107,7 @@ export default function HealthLibrary() {
       />
       <PageHero
         title="Health information, worth your time."
-        lead="Plain-language guides on the questions people actually ask — written for the fictional Aurelia team, reviewed for clarity, and never a substitute for individual medical advice."
+        lead="Plain-language guides on the questions people actually ask — written for the fictional Sehat team, reviewed for clarity, and never a substitute for individual medical advice."
         breadcrumbs={[{ name: 'Health Library', path: '/health-library' }]}
         context="Health library"
         meta={[

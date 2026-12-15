@@ -13,7 +13,7 @@ import {
   NewsletterSection,
   SpecialtiesSection,
   TestimonialsSection,
-  WhyAurelia,
+  WhySehat,
 } from '../components/home/HomeSections';
 import { hospital } from '../data/site';
 import { departments } from '../data/departments';
@@ -25,7 +25,7 @@ const hospitalSchema = {
   '@type': 'Hospital',
   '@id': `${hospital.url}/#hospital`,
   name: hospital.name,
-  alternateName: 'Aurelia Care',
+  alternateName: 'Sehat Care',
   url: hospital.url,
   logo: `${hospital.url}/favicon/favicon.svg`,
   image: `${hospital.url}/assets/images/hospital/hero-consultation-1200.webp`,
@@ -61,7 +61,7 @@ export default function Home() {
     <>
       <Seo
         title="Free Hospital Website Template & Pakistani Hospital Demo"
-        description="Download a free hospital website template built with React, TypeScript and Vite. Aurelia Care is a fictional Pakistani hospital with a doctor directory, appointment booking, full search, responsive design and production-grade SEO."
+        description="Download a free hospital website template built with React, TypeScript and Vite. Sehat Care is a fictional Pakistani hospital with a doctor directory, appointment booking, full search, responsive design and production-grade SEO."
         path="/"
         image="/assets/images/branding/og-image.jpg"
         keywords="free hospital website template, hospital website template download, React hospital website, Pakistani hospital website, healthcare website design, open source hospital template, Vite TypeScript template"
@@ -73,7 +73,7 @@ export default function Home() {
       <HospitalStory />
       <SpecialtiesSection />
       <FeaturedDoctors />
-      <WhyAurelia />
+      <WhySehat />
       <DiagnosticsServices />
       <EmergencySection />
       <FacilitiesSection />

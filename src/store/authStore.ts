@@ -132,7 +132,7 @@ export const useAuthStore = create<AuthState>((set, get) => ({
   },
 
   enterDemo: () => {
-    const demoEmail = 'ayesha.farooq@demo.aureliacare.pk';
+    const demoEmail = 'ayesha.farooq@demo.sehatcare.pk';
     const existing =
       get().accounts.find((account) => account.id === 'patient_demo_ayesha') ??
       get().accounts.find((account) => account.email.toLowerCase() === demoEmail);

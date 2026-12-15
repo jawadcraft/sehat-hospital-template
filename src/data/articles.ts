@@ -154,7 +154,7 @@ export const articles: Article[] = [
     image: '/assets/images/health-library/nutrition-1200.webp',
     imageAlt: 'Overhead still life of vegetables, lentils, olive oil and fresh herbs on a pale counter',
     author: {
-      name: 'Aurelia Dietetics Team',
+      name: 'Sehat Dietetics Team',
       role: 'Clinical nutrition team (illustrative)',
       initials: 'AD',
     },
@@ -359,7 +359,7 @@ export const articles: Article[] = [
     image: '/assets/images/health-library/fitness-1200.webp',
     imageAlt: 'A person stretching on a yoga mat in a bright studio with plants',
     author: {
-      name: 'Aurelia Movement Team',
+      name: 'Sehat Movement Team',
       role: 'Physiotherapy and rehabilitation (illustrative)',
       initials: 'MT',
     },
@@ -493,7 +493,7 @@ export const articles: Article[] = [
     image: '/assets/images/health-library/general-wellness-1200.webp',
     imageAlt: 'A quiet morning scene with water, fruit and walking shoes by a sunlit window',
     author: {
-      name: 'Aurelia Editorial Team',
+      name: 'Sehat Editorial Team',
       role: 'Health content team (illustrative)',
       initials: 'AE',
     },

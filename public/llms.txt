@@ -1,14 +1,14 @@
-# Aurelia Care Hospital — free hospital website template
+# Sehat Care Hospital — free hospital website template
 
 > A free, open-source hospital website template built with React, TypeScript,
 > Vite and hand-written CSS. The demo is a fictional Pakistani hospital in
 > Islamabad. No real clinical services, bookings, payments, medical records or
 > patient data are involved.
-> Live demo: https://jawadiftikhar-dev.github.io/aurelia-hospital-website/
+> Live demo: https://sehat.jawadiftikhar.com/
 
 ## About
 
-Aurelia Care Hospital is a free, open-source hospital website template and a
+Sehat Care Hospital is a free, open-source hospital website template and a
 design/engineering demonstration of a fictional Pakistani multi-specialty
 hospital in Islamabad. It is built with React, TypeScript, Vite and vanilla CSS.
 All clinicians, departments, facilities, testimonials, articles and locations are
@@ -17,15 +17,15 @@ appointments only in the visitor's own browser via localStorage.
 
 ## Main sections
 
-- [Home](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/): overview, specialties and booking entry.
-- [Departments](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/departments): directory of clinical departments.
-- [Doctors](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/doctors): fictional clinician directory and profiles.
-- [Services](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/services): care services and procedure information.
-- [Appointment](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/appointment): local demonstration booking wizard.
-- [Patient guide](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/patient-guide): practical visit information.
-- [Health library](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/health-library): sample patient education articles.
-- [Contact](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/contact): fictional contact details and enquiry form.
-- [Emergency](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/emergency): sample emergency information.
+- [Home](https://sehat.jawadiftikhar.com/): overview, specialties and booking entry.
+- [Departments](https://sehat.jawadiftikhar.com/departments): directory of clinical departments.
+- [Doctors](https://sehat.jawadiftikhar.com/doctors): fictional clinician directory and profiles.
+- [Services](https://sehat.jawadiftikhar.com/services): care services and procedure information.
+- [Appointment](https://sehat.jawadiftikhar.com/appointment): local demonstration booking wizard.
+- [Patient guide](https://sehat.jawadiftikhar.com/patient-guide): practical visit information.
+- [Health library](https://sehat.jawadiftikhar.com/health-library): sample patient education articles.
+- [Contact](https://sehat.jawadiftikhar.com/contact): fictional contact details and enquiry form.
+- [Emergency](https://sehat.jawadiftikhar.com/emergency): sample emergency information.
 
 ## Notes for automated agents
 
@@ -35,11 +35,11 @@ appointments only in the visitor's own browser via localStorage.
 
 ## Optional
 
-- [Sitemap](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/sitemap.xml)
-- [Accessibility statement](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/accessibility)
-- [Privacy policy](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/privacy-policy)
+- [Sitemap](https://sehat.jawadiftikhar.com/sitemap.xml)
+- [Accessibility statement](https://sehat.jawadiftikhar.com/accessibility)
+- [Privacy policy](https://sehat.jawadiftikhar.com/privacy-policy)
 
 ## Free template
 
-- [Free hospital website template](https://jawadiftikhar-dev.github.io/aurelia-hospital-website/free-hospital-website-template): download, stack, licensing and custom development.
-- [GitHub repository](https://github.com/jawadiftikhar-dev/aurelia-hospital-website): source code under the MIT licence.
+- [Free hospital website template](https://sehat.jawadiftikhar.com/free-hospital-website-template): download, stack, licensing and custom development.
+- [GitHub repository](https://github.com/jawadiftikhar-dev/sehat-hospital-template): source code under the MIT licence.

@@ -1,12 +1,12 @@
-# Aurelia Care Hospital — Free Hospital Website Template
+# Sehat Care Hospital — Free Hospital Website Template
 
 A premium, fully responsive hospital website template built with **React 19, TypeScript, Vite and hand-written CSS**. The demo is a fictional **Pakistani multi-specialty hospital in Islamabad**, designed as a free, open-source starting point for clinics, hospitals and healthcare portfolios.
 
-**Live demo:** https://jawadiftikhar-dev.github.io/aurelia-hospital-website/  
-**Download:** [Download the latest ZIP](https://github.com/jawadiftikhar-dev/aurelia-hospital-website/archive/refs/heads/main.zip)  
-**Source:** https://github.com/jawadiftikhar-dev/aurelia-hospital-website
+**Live demo:** https://sehat.jawadiftikhar.com/  
+**Download:** [Download the latest ZIP](https://github.com/jawadiftikhar-dev/sehat-hospital-template/archive/refs/heads/main.zip)  
+**Source:** https://github.com/jawadiftikhar-dev/sehat-hospital-template
 
-> **Hire the developer behind Aurelia.** If you want a fully customised website, a premium redesign, real integrations (booking, CMS, payments, WhatsApp), or you want this template made yours, hire me:
+> **Hire the developer behind Sehat.** If you want a fully customised website, a premium redesign, real integrations (booking, CMS, payments, WhatsApp), or you want this template made yours, hire me:
 >
 > - Portfolio & contact: **https://www.jawadiftikhar.com#contact**
 > - Email: **hello@jawadiftikhar.com**
@@ -26,7 +26,7 @@ A premium, fully responsive hospital website template built with **React 19, Typ
 
 ## Screenshots
 
-![Aurelia Care Hospital homepage](docs/home-preview.jpg)
+![Sehat Care Hospital homepage](docs/home-preview.jpg)
 
 The live demo includes the doctor directory in grid and list views, a full-width search sheet, the appointment review and confirmation, and responsive layouts from 360 px upward.
 
@@ -73,8 +73,8 @@ No Tailwind, Bootstrap, MUI, Chakra or utility-first CSS.
 ## Run locally
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/aurelia-hospital-website.git
-cd aurelia-hospital-website
+git clone https://github.com/jawadiftikhar-dev/sehat-hospital-template.git
+cd sehat-hospital-template
 npm install
 npm run dev
 ```
@@ -102,16 +102,18 @@ npm run lint
 
 ## Deployment (GitHub Pages)
 
-This repository includes `.github/workflows/deploy.yml`, which builds and publishes the site on every push to `main`.
+This repository includes `.github/workflows/deploy.yml`, which builds and publishes the site on every push to `main`. The site is served at the root of the custom domain **https://sehat.jawadiftikhar.com/**.
 
-The project is built with the base path `/aurelia-hospital-website/` on GitHub Pages. If you rename the repository:
+Custom-domain setup:
 
-1. Update `VITE_BASE_PATH` in `.github/workflows/deploy.yml`.
-2. Update `hospital.url` in `src/data/site.ts`.
-3. Update the canonical URLs in `public/sitemap.xml`, `public/robots.txt` and `public/llms.txt`.
-4. Update the Open Graph URLs in `index.html`.
+1. `public/CNAME` contains `sehat.jawadiftikhar.com`.
+2. Hostinger DNS has a `CNAME` record for `sehat` pointing to `jawadiftikhar-dev.github.io`.
+3. GitHub Pages is configured with the custom domain and HTTPS enforcement.
+4. Vite builds with base `/`, and `hospital.url` in `src/data/site.ts` is `https://sehat.jawadiftikhar.com`.
 
-The postbuild script copies `index.html` to `404.html` so direct links to React Router pages work on GitHub Pages.
+If you use your own domain, update `public/CNAME`, `hospital.url`, the canonical/Open Graph URLs in `index.html`, `public/sitemap.xml`, `public/robots.txt` and `public/llms.txt`.
+
+The postbuild script copies `index.html` to `404.html` and creates a real directory index for every sitemap route, so direct links to React Router pages return HTTP 200 on GitHub Pages.
 
 ## SEO and accessibility
 
@@ -126,7 +128,7 @@ The postbuild script copies `index.html` to `404.html` so direct links to React 
 
 Released under the **MIT Licence** — see [`LICENSE`](./LICENSE).
 
-Aurelia Care Hospital is fictional. It is not a real medical facility. All clinicians, addresses, phone numbers, fees, testimonials, articles and imagery are illustrative for this template. No real appointments, payments, medical records or authentication are created. In a real emergency in Pakistan, call **Rescue 1122**.
+Sehat Care Hospital is fictional. It is not a real medical facility. All clinicians, addresses, phone numbers, fees, testimonials, articles and imagery are illustrative for this template. No real appointments, payments, medical records or authentication are created. In a real emergency in Pakistan, call **Rescue 1122**.
 
 ---
 

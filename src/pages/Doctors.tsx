@@ -135,13 +135,13 @@ export default function Doctors() {
     <>
       <Seo
         title="Find a doctor"
-        description="Search 20 fictional Pakistani specialist profiles by name, specialty, experience, languages and availability at Aurelia Care Hospital, Islamabad."
+        description="Search 20 fictional Pakistani specialist profiles by name, specialty, experience, languages and availability at Sehat Care Hospital, Islamabad."
         path="/doctors"
         breadcrumbs={[{ name: 'Doctors', path: '/doctors' }]}
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'CollectionPage',
-          name: 'Aurelia Care Hospital doctor directory',
+          name: 'Sehat Care Hospital doctor directory',
           description:
             'A fictional doctor directory created for a website demonstration. Not a real physician directory.',
           disambiguatingDescription:

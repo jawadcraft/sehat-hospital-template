@@ -55,7 +55,7 @@ export default function ArticleDetail() {
   };
 
   const emailLink = `mailto:?subject=${encodeURIComponent(article.title)}&body=${encodeURIComponent(
-    `I thought you might find this Aurelia Care health article useful:\n\n${articleUrl}\n\nThis is educational content from a fictional hospital demonstration.`,
+    `I thought you might find this Sehat Care health article useful:\n\n${articleUrl}\n\nThis is educational content from a fictional hospital demonstration.`,
   )}`;
 
   return (
