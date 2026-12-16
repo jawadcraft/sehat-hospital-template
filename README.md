@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/sehat-hospital-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/sehat-hospital-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/sehat.html](https://docs.jawadiftikhar.com/docs/sehat.html) - setup, customisation, deployment and connecting real data.
 
 A premium, fully responsive hospital website template built with **React 19, TypeScript, Vite and hand-written CSS**. The demo is a fictional **Pakistani multi-specialty hospital in Islamabad**, designed as a free, open-source starting point for clinics, hospitals and healthcare portfolios.
 

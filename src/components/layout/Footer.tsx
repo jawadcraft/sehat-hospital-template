@@ -150,6 +150,7 @@ export function Footer() {
               Back to top
               <ArrowUp size={13} aria-hidden="true" />
             </a>
+                <a className="footer-bottom__top" href="https://docs.jawadiftikhar.com/docs/sehat.html">Documentation</a>
           </div>
         </div>
       </div>
